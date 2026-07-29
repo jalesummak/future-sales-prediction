@@ -2,6 +2,10 @@
 
 A time series project developed in Python as part of a data science portfolio.
 
+## Why I built this project
+
+I built this project to study temporal patterns and translate historical observations into useful forecasts.
+
 ## Overview
 
 This repository demonstrates an end-to-end data science workflow, including exploration, preprocessing, modeling, and evaluation where applicable.
